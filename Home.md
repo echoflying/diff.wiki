@@ -8,5 +8,6 @@ It's just a small project for learning python and try to use LLM
 - user can config own LLM model, but I don't want to build a user system
 - better edit and confirm window layout. maybe like windows diff.
 - statistic of LLM using
+- manage the local data, clear and more
 - learning using debug system and log system in python
 - learning using testing system
